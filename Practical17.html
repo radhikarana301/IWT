@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Creative Studio</title>
+<style>
+body { font-family:Arial; background:#f4f4f4; text-align:center; }
+.card { width:260px; margin:50px auto; padding:20px; background:white;
+border-radius:12px; transition:transform .4s; animation:fade 1s ease; }
+.card:hover { transform:translateY(-10px); }
+img { width:100%; border-radius:8px; transition:transform .4s; }
+img:hover { transform:scale(1.05); }
+button { padding:10px 20px; background:#222; color:white; border:0;
+transition:background .3s, transform .3s; cursor:pointer; }
+button:hover { background:#666; transform:scale(1.08); }
+@keyframes fade {
+from { opacity:0; transform:translateY(20px); }
+to { opacity:1; transform:translateY(0); }
+}
+</style>
+</head>
+<body>
+<h1>Creative Studio</h1>
+<div class="card">
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=400" alt="Creative workspace">
+<h2>Creative Workspace</h2>
+<p>Explore ideas and create something amazing.</p>
+<button>Explore More</button>
+</div>
+</body>
+</html>
