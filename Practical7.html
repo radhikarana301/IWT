@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Registration</title>
+    <style>
+        body { font-family: sans-serif; margin: 30px; }
+        form { max-width: 350px; }
+        input, select { display: block; width: 100%; margin: 4px 0 10px; padding: 4px; box-sizing: border-box; }
+        input:invalid:not(:placeholder-shown) { border-color: red; }
+        .inline { display: inline; width: auto; margin-right: 5px; }
+    </style>
+</head>
+<body>
+    <form>
+        <h2>Student Registration</h2>
+        <label>Full Name:</label>
+        <input type="text" required minlength="3" maxlength="50" placeholder="John Doe">
+        <label>Email Address:</label>
+        <input type="email" required placeholder="student@college.edu">
+        <label>Age (16-60):</label>
+        <input type="number" required min="16" max="60" placeholder="18">
+
+        <label>Password (Min 6 chars, 1 number):</label>
+        <input type="password" required minlength="6" pattern="(?=.*\d).{6,}" placeholder="Create password">
+        <label>Course:</label>
+        <select required>
+            <option value="">Select course</option>
+            <option>Computer Science</option>
+            <option>Information Technology</option>
+        </select>
+        <label><input type="checkbox" class="inline" required> I agree to terms</label><br><br>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
