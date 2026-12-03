@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Daily News</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body { margin:0; font-family:Arial; background:#f5f5f5; }
+header { background:#222; color:white; padding:2vh 4vw; }
+.container { display:flex; flex-wrap:wrap; gap:2vw; padding:2rem; }
+article { background:white; padding:1.5rem; flex:1 1 250px; }
+img { width:100%; height:25vh; object-fit:cover; }
+h1 { font-size:2rem; }
+p { font-size:1rem; line-height:1.5; }
+@media (max-width:768px) {
+.container { flex-direction:column; padding:1rem; }
+h1 { font-size:1.5rem; }
+img { height:30vh; }
+}
+@media (max-width:480px) {
+header { text-align:center; }
+h1 { font-size:1.3rem; }
+article { padding:1rem; }
+}
+</style>
+</head>
+<body>
+<header><h1>Daily News</h1>
+<p>Your World, Your News</p></header>
+<div class="container">
+<article>
+<img src="https://images.unsplash.com/photo-1504711434969-e33886168f5c?w=500" alt="Newspaper">
+<h2>Latest Headlines</h2>
+<p>Stay updated with the latest news and events around the world.</p>
+</article>
+<article>
+<img src="https://images.unsplash.com/photo-1495020689067-958852a7765e?w=500" alt="News">
+<h2>Technology News</h2>
+<p>Discover new innovations and developments in technology.</p>
+</article>
+</div>
+</body>
+</html>
