@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Creative Learning Hub</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f7f7f7;
+            color: #292929;
+            font-size: 16px;
+        }
+        header {
+            background-color: #202020;
+            color: white;
+            text-align: center;
+            padding: 35px;
+            border-bottom: 4px solid #c9a34e;
+        }
+        header h1 {
+            font-size: 35px;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin-top: 10px;
+            color: #e0c477;
+            font-style: italic;
+        }
+        nav {
+            background-color: #333333;
+            text-align: center;
+            padding: 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 18px;
+            font-weight: bold;
+        }
+        nav a:hover {
+            color: #e0c477;
+        }
+        section {
+            padding: 40px;
+            margin: 20px;
+        }
+        h2 {
+            color: #9b782d;
+            text-align: center;
+            font-size: 28px;
+            margin-bottom: 25px;
+        }
+        .description {
+            color: #555;
+            font-size: 18px;
+            line-height: 1.8;
+            text-align: center;
+        }
+        .course {
+            display: inline-block;
+            background-color: white;
+            width: 30%;
+            min-height: 150px;
+            padding: 25px;
+            margin: 10px;
+            border: 1px solid #d6bd83;
+            border-radius: 8px;
+            box-shadow: 0 3px 10px #ddd;
+            transition: 0.3s;
+        }
+        .course h3 {
+            color: #9b782d;
+        }
+        .course p {
+            margin-top: 12px;
+            line-height: 1.6;
+        }
+        .course:hover {
+            transform: translateY(-5px);
+            background-color: #fffaf0;
+        }
+        #special {
+            background-color: #ece8df;
+            border-radius: 8px;
+            padding: 35px;
+        }
+        h4 {
+            color: #333;
+            text-align: center;
+            margin-bottom: 15px;
+        }
+        footer {
+            background-color: #202020;
+            color: white;
+            text-align: center;
+            padding: 22px;
+            border-top: 4px solid #c9a34e;
+        }
+        @media (max-width: 600px) {
+            .course {
+                width: 100%;
+                margin: 10px 0;
+            }
+            header h1 {
+                font-size: 25px;
+            }
+            nav a {
+                display: inline-block;
+                margin: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header style="letter-spacing: 1px;">
+        <h1>Creative Learning Hub</h1>
+        <p>Learn Skills and Build Your Future</p>
+    </header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#courses">Courses</a>
+        <a href="#special">About</a>
+    </nav>
+    <main>
+        <section id="home">
+            <h2>Welcome to Our Learning Hub</h2>
+            <p class="description">
+                Education is the key to success.
+                Our platform helps students learn new skills,
+                explore technology and achieve their goals.
+            </p>
+            <p style="color: #a17b27; font-size: 21px;
+            font-weight: bold; text-align: center;
+            margin-top: 20px;">
+                Start Learning Today!
+            </p>
+        </section>
+        <section id="courses">
+            <h2>Our Popular Courses</h2>
+            <div class="course">
+                <h3>Web Development</h3>
+                <p>Learn HTML, CSS and create attractive websites.</p>
+            </div>
+            <div class="course">
+                <h3>Programming in C</h3>
+                <p>Learn programming logic, loops and functions.</p>
+            </div>
+            <div class="course">
+                <h3>Computer Science</h3>
+                <p>Understand computers and modern technology.</p>
+            </div>
+        </section>
+        <section id="special">
+            <h2>Why Choose Us?</h2>
+            <h4>Learn at Your Own Pace</h4>
+            <p class="description">
+                We provide simple learning resources,
+                practical examples and useful study material for college students.
+            </p>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Creative Learning Hub | All Rights Reserved</p>
+    </footer>
+</body>
+</html>
