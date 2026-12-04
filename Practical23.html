@@ -1,48 +1,258 @@
+<!—Before Maintenance-->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ABC College</title>
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #eeeeee;
+            margin: 0;
+        }
+        header {
+            background-color: navy;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: black;
+            padding: 15px;
+        }
+        nav a {
+            color: white;
+            margin: 15px;
+        }
+        .content {
+            padding: 20px;
+        }
+        img {
+            width: 500px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>ABC College</h1>
+    <p>Welcome to our college</p>
+</header>
+<nav>
+    <a href="wronghome.html">Home</a>
+    <a href="wrongabout.html">About</a>
+    <a href="wrongcontact.html">Contact</a>
+</nav>
+<div class="content">
+    <h2>About Our College</h2>
+    <p>ABC College provides education to students. Our website contains old information.</p>
+    <img src="wrong-image.jpg">
+    <h2>Our Courses</h2>
+    <ul>
+        <li>B.Tech</li>
+        <li>BCA</li>
+        <li>BBA</li>
+    </ul>
+    <a href="wrongpage.html">View More</a>
+</div>
+</body>
+</html>
+<!--After Maintenance-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>ABC College</title>
-<style>
-
-body{font-family:Arial;margin:0;background:#f4f4f4}
-header,footer{background:navy;color:white;text-align:center;padding:15px}
-nav{text-align:center;padding:12px;background:#333}
-nav a{color:white;margin:10px}
-section{background:white;padding:20px;margin:15px}
-a:focus,button:focus{outline:3px solid orange}
-@media(max-width:600px){
- nav a{display:block;margin:12px}
- section{margin:8px}
-}
-
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ABC College | Excellence in Education</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fc;
+            color: #26364a;
+        }
+        header {
+            background: linear-gradient(120deg, #102b50, #2875b9);
+            color: white;
+            text-align: center;
+            padding: 45px 20px;
+        }
+        header h1 {
+            font-size: 38px;
+            margin: 0;
+        }
+        header p {
+            font-size: 17px;
+        }
+        nav {
+            background: #102b50;
+            text-align: center;
+            padding: 16px;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 18px;
+            font-weight: bold;
+            display: inline-block;
+        }
+        nav a:hover {
+            color: #77c7ff;
+        }
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+        section {
+            margin-bottom: 35px;
+        }
+        .hero {
+            background: white;
+            padding: 30px;
+            border-radius: 14px;
+            text-align: center;
+            box-shadow: 0 4px 15px #dce3ed;
+        }
+        .hero h2 {
+            color: #174d82;
+            font-size: 28px;
+        }
+        .hero p {
+            line-height: 1.8;
+        }
+        .college-image {
+            width: 100%;
+            max-width: 650px;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-top: 15px;
+        }
+        .section-title {
+            text-align: center;
+            color: #174d82;
+            font-size: 27px;
+            margin-bottom: 25px;
+        }
+        .courses {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 22px;
+        }
+        .card {
+            background: white;
+            padding: 25px 15px;
+            text-align: center;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #dce3ed;
+            transition: 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 8px 20px #c7d5e6;
+        }
+        .card h3 {
+            color: #236ca5;
+        }
+        .about, .contact {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 12px #dce3ed;
+            line-height: 1.8;
+        }
+        a:focus {
+            outline: 3px solid orange;
+            outline-offset: 4px;
+        }
+        footer {
+            background: #102b50;
+            color: white;
+            text-align: center;
+            padding: 22px;
+        }
+        @media (max-width: 700px) {
+            header h1 {
+                font-size: 28px;
+            }
+            nav a {
+                margin: 8px;
+            }
+            .courses {
+                grid-template-columns: 1fr;
+            }
+            .college-image {
+                height: 200px;
+            }
+        }
+    </style>
 </head>
 <body>
-<header><h1>ABC College</h1>
-<p>Quality Education for Everyone</p></header>
+<header id="home">
+    <h1>ABC COLLEGE</h1>
+    <p>Learn Today | Lead Tomorrow</p>
+</header>
 <nav aria-label="Main navigation">
-<a href="#home">Home</a>
-<a href="#courses">Courses</a>
-<a href="#contact">Contact</a>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#courses">Courses</a>
+    <a href="#contact">Contact</a>
 </nav>
 <main>
-<section id="home">
-<h2>Welcome</h2>
-<p>Explore our college and academic programs.</p>
-</section>
-<section id="courses">
-
-<h2>Our Courses</h2>
-<p>B.Tech CSE, IT and ECE</p>
-</section>
-<section id="contact">
-<h2>Contact Us</h2>
-
-<p>Email: info@example.com</p>
-</section>
+    <section class="hero">
+        <h2>Welcome to ABC College</h2>
+        <p>
+            Discover your potential with quality education,
+            modern learning facilities and excellent
+            career opportunities.
+        </p>
+        <img
+            src="college.jpegs"
+            alt="Modern ABC College campus"
+            class="college-image">
+    </section>
+    <section id="about">
+        <h2 class="section-title">About Our College</h2>
+        <div class="about">
+            <p>
+                ABC College is committed to providing
+                quality education and developing future
+                leaders. We focus on practical knowledge,
+                innovation and student success.
+            </p>
+        </div>
+    </section>
+    <section id="courses">
+        <h2 class="section-title">Our Popular Courses</h2>
+        <div class="courses">
+            <div class="card">
+                <h3>B.Tech</h3>
+                <p>Explore technology, engineering and innovation.</p>
+            </div>
+            <div class="card">
+                <h3>BCA</h3>
+                <p>Build your future in computer applications.</p>
+            </div>
+            <div class="card">
+                <h3>BBA</h3>
+                <p>Develop business and management skills.</p>
+            </div>
+        </div>
+    </section>
+    <section id="contact">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact">
+            <p><b>Email:</b> info@abccollege.com</p>
+            <p><b>Phone:</b> 9876543210</p>
+            <p><b>Address:</b> College Road, India</p>
+        </div>
+    </section>
 </main>
-<footer><p>&copy; 2026 ABC College</p></footer>
-</body> 
+<footer>
+    <p>© 2026 ABC College | All Rights Reserved</p>
+    <p>Education for a Better Future</p>
+</footer>
+</body>
 </html>
